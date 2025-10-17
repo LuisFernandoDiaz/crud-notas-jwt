@@ -1,0 +1,14 @@
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\bin\Debug\net8.0\TempModels.deps.json
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\bin\Debug\net8.0\TempModels.runtimeconfig.json
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\bin\Debug\net8.0\TempModels.dll
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\bin\Debug\net8.0\TempModels.pdb
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\obj\Debug\net8.0\TempModels.csproj.AssemblyReference.cache
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\obj\Debug\net8.0\TempModels.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\obj\Debug\net8.0\TempModels.AssemblyInfoInputs.cache
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\obj\Debug\net8.0\TempModels.AssemblyInfo.cs
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\obj\Debug\net8.0\TempModels.csproj.CoreCompileInputs.cache
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\obj\Debug\net8.0\TempModels.dll
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\obj\Debug\net8.0\refint\TempModels.dll
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\obj\Debug\net8.0\TempModels.pdb
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\obj\Debug\net8.0\TempModels.genruntimeconfig.cache
+C:\Users\Mayky\OneDrive\Escritorio\ProyectoCalendariBlockNote\ProyectoCalendariBlockNote\TempModels\obj\Debug\net8.0\ref\TempModels.dll

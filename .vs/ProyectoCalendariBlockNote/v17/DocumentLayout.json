@@ -1,0 +1,336 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\custom\\utilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\custom\\utilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\servicios\\serviciosimpl\\notaserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\servicios\\serviciosimpl\\notaserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\servicios\\inotaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\servicios\\inotaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\models\\notacalendario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\models\\notacalendario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\models\\dto\\notadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\models\\dto\\notadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\models\\dto\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\models\\dto\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\models\\micalendariodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\models\\micalendariodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\controllers\\notascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\controllers\\notascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\models\\dto\\crearnotadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\models\\dto\\crearnotadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\proyectocalendariblocknote.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\models\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\models\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|c:\\users\\mayky\\onedrive\\escritorio\\proyectocalendariblocknote\\proyectocalendariblocknote\\proyectocalendariblocknote\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9ACAB7F8-1AC7-4E07-AB7A-62B44AA5A917}|ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.csproj|solutionrelative:proyectocalendariblocknote\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccesoController.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Controllers\\AccesoController.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Controllers\\AccesoController.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Controllers\\AccesoController.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Controllers\\AccesoController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T02:55:46.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsuarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\DTO\\UsuarioDTO.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Models\\DTO\\UsuarioDTO.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\DTO\\UsuarioDTO.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Models\\DTO\\UsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T02:53:29.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Models\\DTO\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Models\\DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T02:53:17.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Utilidades.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Custom\\Utilidades.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Custom\\Utilidades.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Custom\\Utilidades.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Custom\\Utilidades.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:30:43.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\Usuario.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:25:51.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NotaCalendario.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\NotaCalendario.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Models\\NotaCalendario.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\NotaCalendario.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Models\\NotaCalendario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:25:50.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MiCalendarioDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\MiCalendarioDbContext.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Models\\MiCalendarioDbContext.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\MiCalendarioDbContext.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Models\\MiCalendarioDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:24:35.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\appsettings.Development.json",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-02T01:23:24.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-02T01:23:18.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProyectoCalendariBlockNote.http",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.http",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.http",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.http",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-02T01:22:28.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\WeatherForecast.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:12:56.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NotasController.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Controllers\\NotasController.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Controllers\\NotasController.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Controllers\\NotasController.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Controllers\\NotasController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwFcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T04:48:43.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CrearNotaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\DTO\\CrearNotaDTO.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Models\\DTO\\CrearNotaDTO.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\DTO\\CrearNotaDTO.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Models\\DTO\\CrearNotaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T01:25:49.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NotaServiceImpl.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Servicios\\ServiciosIMPL\\NotaServiceImpl.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Servicios\\ServiciosIMPL\\NotaServiceImpl.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Servicios\\ServiciosIMPL\\NotaServiceImpl.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Servicios\\ServiciosIMPL\\NotaServiceImpl.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T00:58:24.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NotaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\DTO\\NotaDTO.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Models\\DTO\\NotaDTO.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Models\\DTO\\NotaDTO.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Models\\DTO\\NotaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T00:54:19.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "INotaService.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Servicios\\INotaService.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Servicios\\INotaService.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Servicios\\INotaService.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Servicios\\INotaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T00:49:10.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\appsettings.json",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\appsettings.json",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\appsettings.json",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-05T00:32:51.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Program.cs",
+              "RelativeDocumentMoniker": "ProyectoCalendariBlockNote\\Program.cs",
+              "ToolTip": "C:\\Users\\Mayky\\OneDrive\\Escritorio\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\ProyectoCalendariBlockNote\\Program.cs",
+              "RelativeToolTip": "ProyectoCalendariBlockNote\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T00:21:35.524Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

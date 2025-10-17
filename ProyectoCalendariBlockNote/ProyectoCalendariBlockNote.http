@@ -1,0 +1,6 @@
+@ProyectoCalendariBlockNote_HostAddress = http://localhost:5094
+
+GET {{ProyectoCalendariBlockNote_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
